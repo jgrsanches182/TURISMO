@@ -34,3 +34,23 @@
 .lista{
     font-weight: bold;
 }
+
+.listahistoria{
+    color: blue;
+    font-weight: bold;
+}
+
+.casais{
+    color: #591b98;
+    font-weight: bold;
+}
+
+.familia{
+    color: #e5245e;
+    font-weight: bold;
+}
+
+.orcamento{
+    color: #e95e10;
+    font-weight: bold;
+}
